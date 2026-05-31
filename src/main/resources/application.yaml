@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: climalert
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: tu-email@gmail.com
+    password: tu-app-password
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+weatherapi:
+  key: TU_API_KEY_ACA
+  location: Buenos Aires
